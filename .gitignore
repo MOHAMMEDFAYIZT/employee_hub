@@ -1,0 +1,21 @@
+
+# Logs
+*.log
+logs/
+
+# Database backups and dumps
+backups/
+*.sql
+*.dump
+*.backup
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
